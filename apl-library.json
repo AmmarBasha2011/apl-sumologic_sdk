@@ -1,0 +1,20 @@
+{
+  "name": "sumologic_sdk",
+  "package": "sumologic-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة sumologic_sdk للغة APL",
+  "description": "مكتبة sumologic_sdk للغة APL. كلمات عربية للغة APL تلف حزمة sumologic.",
+  "entry": "sumologic_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sumologic-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sumologic_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sumologic_sdk"
+}
