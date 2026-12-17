@@ -1,11 +1,11 @@
-# مكتبة sumologic_sdk للغة APL
+# مكتبة sumologic للغة APL
 
-مكتبة sumologic_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sumologic`.
+مكتبة sumologic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sumologic`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل sumologic_sdk
+عمار مكتبة تحميل sumologic
 ```
 
 أو من داخل مشروعك:
