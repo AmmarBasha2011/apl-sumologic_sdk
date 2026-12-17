@@ -1,9 +1,9 @@
 {
-  "name": "sumologic_sdk",
+  "name": "sumologic",
   "package": "sumologic-sdk",
   "version": "1.0.0",
-  "title": "مكتبة sumologic_sdk للغة APL",
-  "description": "مكتبة sumologic_sdk للغة APL. كلمات عربية للغة APL تلف حزمة sumologic.",
+  "title": "مكتبة sumologic للغة APL",
+  "description": "مكتبة sumologic للغة APL. كلمات عربية للغة APL تلف حزمة sumologic.",
   "entry": "sumologic_sdk_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
