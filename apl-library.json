@@ -3,12 +3,13 @@
   "package": "sumologic-sdk",
   "version": "1.0.0",
   "title": "مكتبة sumologic للغة APL",
-  "description": "مكتبة sumologic للغة APL. كلمات عربية للغة APL تلف حزمة sumologic.",
+  "description": "مكتبة sumologic للغة APL. كلمات عربية للغة APL تلف حزمة sumologic. sumologic (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
   "entry": "sumologic_sdk_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "sumologic-sdk"
+    "sumologic-sdk",
+    "sumologic"
   ],
   "libraries": [],
   "keywords": [
